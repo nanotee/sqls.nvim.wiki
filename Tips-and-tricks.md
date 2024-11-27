@@ -97,7 +97,7 @@ lspconfig.sqls.setup({
 })
 ```
 
-2. **Define a Lua Function for LuaLine
+2. **Define a Lua Function for LuaLine**
 
 Add a helper function to fetch the current database name:
 
