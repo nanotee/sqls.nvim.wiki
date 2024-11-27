@@ -1,5 +1,3 @@
-# Tips and tricks for sqls.nvim
-
 ## 1. Using Command Modifiers
 
 Command modifiers in (Neo)Vim allow you to customize how the result window appears. Here are some practical examples:
